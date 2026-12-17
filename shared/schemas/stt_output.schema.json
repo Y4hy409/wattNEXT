@@ -1,0 +1,69 @@
+{
+  "properties": {
+    "raw_transcript": {
+      "title": "Raw Transcript",
+      "type": "string"
+    },
+    "language_detected": {
+      "default": "unknown",
+      "enum": [
+        "odia",
+        "english",
+        "mixed",
+        "romanized_odia",
+        "unknown"
+      ],
+      "title": "Language Detected",
+      "type": "string"
+    },
+    "confidence": {
+      "default": 0.0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "model_candidate": {
+      "default": "sravaani-0.5-live-adapter",
+      "title": "Model Candidate",
+      "type": "string"
+    },
+    "needs_operator_correction": {
+      "default": true,
+      "title": "Needs Operator Correction",
+      "type": "boolean"
+    },
+    "audio_sample_rate_hz": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Audio Sample Rate Hz"
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error"
+    },
+    "is_stub": {
+      "default": false,
+      "title": "Is Stub",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "raw_transcript"
+  ],
+  "title": "SttTranscriptOutput",
+  "type": "object"
+}

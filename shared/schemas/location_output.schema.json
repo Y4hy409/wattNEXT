@@ -1,0 +1,174 @@
+{
+  "$defs": {
+    "Jurisdiction": {
+      "properties": {
+        "discom": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Discom"
+        },
+        "circle": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Circle"
+        },
+        "division": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Division"
+        },
+        "subdivision": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Subdivision"
+        },
+        "section": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section"
+        }
+      },
+      "title": "Jurisdiction",
+      "type": "object"
+    },
+    "LocationCandidate": {
+      "properties": {
+        "matched_place_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Matched Place Id"
+        },
+        "matched_place_name": {
+          "title": "Matched Place Name",
+          "type": "string"
+        },
+        "jurisdiction": {
+          "$ref": "#/$defs/Jurisdiction"
+        },
+        "match_score": {
+          "title": "Match Score",
+          "type": "number"
+        }
+      },
+      "required": [
+        "matched_place_name",
+        "jurisdiction",
+        "match_score"
+      ],
+      "title": "LocationCandidate",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "extracted_location": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Extracted Location"
+    },
+    "matched_place_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Matched Place Id"
+    },
+    "matched_place_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Matched Place Name"
+    },
+    "jurisdiction": {
+      "$ref": "#/$defs/Jurisdiction"
+    },
+    "match_score": {
+      "default": 0.0,
+      "title": "Match Score",
+      "type": "number"
+    },
+    "candidate_matches": {
+      "items": {
+        "$ref": "#/$defs/LocationCandidate"
+      },
+      "title": "Candidate Matches",
+      "type": "array"
+    },
+    "needs_human_review": {
+      "default": true,
+      "title": "Needs Human Review",
+      "type": "boolean"
+    },
+    "reference_version": {
+      "default": "stub-integration-v1",
+      "title": "Reference Version",
+      "type": "string"
+    },
+    "is_stub": {
+      "default": false,
+      "title": "Is Stub",
+      "type": "boolean"
+    }
+  },
+  "title": "LocationOutput",
+  "type": "object"
+}

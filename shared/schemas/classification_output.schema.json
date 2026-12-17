@@ -1,0 +1,89 @@
+{
+  "$defs": {
+    "ClassificationAlternative": {
+      "properties": {
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "sub_category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sub Category"
+        },
+        "confidence": {
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "category",
+        "confidence"
+      ],
+      "title": "ClassificationAlternative",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Category"
+    },
+    "sub_category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sub Category"
+    },
+    "confidence": {
+      "default": 0.0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "alternatives": {
+      "items": {
+        "$ref": "#/$defs/ClassificationAlternative"
+      },
+      "title": "Alternatives",
+      "type": "array"
+    },
+    "needs_human_review": {
+      "default": true,
+      "title": "Needs Human Review",
+      "type": "boolean"
+    },
+    "model_version": {
+      "default": "stub-integration-v1",
+      "title": "Model Version",
+      "type": "string"
+    },
+    "is_stub": {
+      "default": false,
+      "title": "Is Stub",
+      "type": "boolean"
+    }
+  },
+  "title": "ClassificationOutput",
+  "type": "object"
+}

@@ -1,0 +1,28 @@
+{
+  "properties": {
+    "complaint_text": {
+      "default": "",
+      "title": "Complaint Text",
+      "type": "string"
+    },
+    "language_hint": {
+      "default": "unknown",
+      "enum": [
+        "odia",
+        "english",
+        "mixed",
+        "romanized_odia",
+        "unknown"
+      ],
+      "title": "Language Hint",
+      "type": "string"
+    },
+    "structured_features": {
+      "additionalProperties": true,
+      "title": "Structured Features",
+      "type": "object"
+    }
+  },
+  "title": "ClassificationInput",
+  "type": "object"
+}

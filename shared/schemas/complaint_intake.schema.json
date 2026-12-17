@@ -1,0 +1,199 @@
+{
+  "properties": {
+    "source_channel": {
+      "default": "Web Portal",
+      "title": "Source Channel",
+      "type": "string"
+    },
+    "intake_mode": {
+      "default": "web_form",
+      "enum": [
+        "web_form",
+        "helpline_live",
+        "voice_upload",
+        "ivr_transfer",
+        "structured_import"
+      ],
+      "title": "Intake Mode",
+      "type": "string"
+    },
+    "attending_agent_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Attending Agent Id"
+    },
+    "capturing_user_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Capturing User Id"
+    },
+    "consumer_category": {
+      "default": "DOM_OTH",
+      "title": "Consumer Category",
+      "type": "string"
+    },
+    "segment_rural_urban": {
+      "default": "URBAN",
+      "enum": [
+        "RURAL",
+        "URBAN"
+      ],
+      "title": "Segment Rural Urban",
+      "type": "string"
+    },
+    "raw_narrative": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Raw Narrative"
+    },
+    "corrected_narrative": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Corrected Narrative"
+    },
+    "language_hint": {
+      "default": "unknown",
+      "enum": [
+        "odia",
+        "english",
+        "mixed",
+        "romanized_odia",
+        "unknown"
+      ],
+      "title": "Language Hint",
+      "type": "string"
+    },
+    "reported_location_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reported Location Text"
+    },
+    "reported_circle": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reported Circle"
+    },
+    "reported_division": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reported Division"
+    },
+    "reported_sub_division": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reported Sub Division"
+    },
+    "reported_section": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reported Section"
+    },
+    "stt_used": {
+      "default": false,
+      "title": "Stt Used",
+      "type": "boolean"
+    },
+    "stt_model_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Stt Model Version"
+    },
+    "stt_confidence": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Stt Confidence"
+    },
+    "received_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Received At"
+    }
+  },
+  "title": "ComplaintIntakeRequest",
+  "type": "object"
+}

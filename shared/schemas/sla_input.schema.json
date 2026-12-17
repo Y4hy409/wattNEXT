@@ -1,0 +1,53 @@
+{
+  "properties": {
+    "category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Category"
+    },
+    "sub_category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sub Category"
+    },
+    "segment_rural_urban": {
+      "default": "URBAN",
+      "title": "Segment Rural Urban",
+      "type": "string"
+    },
+    "jurisdiction": {
+      "additionalProperties": true,
+      "title": "Jurisdiction",
+      "type": "object"
+    },
+    "received_at": {
+      "format": "date-time",
+      "title": "Received At",
+      "type": "string"
+    },
+    "available_features": {
+      "additionalProperties": true,
+      "title": "Available Features",
+      "type": "object"
+    }
+  },
+  "required": [
+    "received_at"
+  ],
+  "title": "SlaPredictionInput",
+  "type": "object"
+}

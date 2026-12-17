@@ -1,0 +1,46 @@
+{
+  "note": "SYNTHETIC_DEV_ONLY - Synthetic sample intake requests for API & UI testing.",
+  "samples": [
+    {
+      "label": "Romanized Odia Power Outage (Helpline)",
+      "payload": {
+        "source_channel": "Call Centre",
+        "intake_mode": "helpline_live",
+        "attending_agent_id": "OP-104",
+        "capturing_user_id": "OP-104",
+        "consumer_category": "DOM_OTH",
+        "segment_rural_urban": "URBAN",
+        "raw_narrative": "Aji sakalu current nahi, Badambadi bus stand pakhare",
+        "language_hint": "romanized_odia",
+        "reported_location_text": "Badambadi"
+      }
+    },
+    {
+      "label": "Urgent Safety Hazard (Snapped Live Wire)",
+      "payload": {
+        "source_channel": "Fuse Call Centre",
+        "intake_mode": "helpline_live",
+        "attending_agent_id": "OP-101",
+        "capturing_user_id": "OP-101",
+        "consumer_category": "DOM_OTH",
+        "segment_rural_urban": "URBAN",
+        "raw_narrative": "Transformer sparking and live electric wire snapped near Bidanasi school",
+        "language_hint": "english",
+        "reported_location_text": "Bidanasi"
+      }
+    },
+    {
+      "label": "Structured-Only Complaint (No Narrative)",
+      "payload": {
+        "source_channel": "IVRS",
+        "intake_mode": "structured_import",
+        "consumer_category": "DOM_OTH",
+        "segment_rural_urban": "RURAL",
+        "reported_circle": "Electrical Circle,Cuttack",
+        "reported_division": "CED,CUTTACK",
+        "reported_sub_division": "CHOUDWAR",
+        "reported_section": "CHOUDWAR"
+      }
+    }
+  ]
+}

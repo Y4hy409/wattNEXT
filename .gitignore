@@ -1,0 +1,42 @@
+# Hackathon & Utility Dataset Protection (NEVER commit challenge data)
+statement_6/
+*.parquet
+*.csv
+!WattNEXT/data/synthetic_samples/*.csv
+!data/synthetic_samples/*.csv
+data/raw/
+data/local/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Trained model binaries
+*.joblib
+*.pkl
+*.onnx
+*.pt
+*.bin
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+.vite/
+*.tsbuildinfo
+
+# Environment & IDE
+.env
+.env.local
+.DS_Store
+Thumbs.db

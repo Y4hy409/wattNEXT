@@ -1,0 +1,189 @@
+{
+  "note": "SYNTHETIC_DEV_ONLY - Clearly labelled synthetic reference records for local development and demo without committing challenge files.",
+  "reference_version": "synthetic-dev-v1",
+  "jurisdictions": [
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle,Cuttack",
+      "division_name": "CDD-1,CUTTACK",
+      "sub_division_name": "SUB DIVISION 06",
+      "section_name": "BIDANASI",
+      "segment_rural_urban": "URBAN",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle,Cuttack",
+      "division_name": "CDD-1,CUTTACK",
+      "sub_division_name": "SUB DIVISION 01",
+      "section_name": "BADAMBADI",
+      "segment_rural_urban": "URBAN",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle,Cuttack",
+      "division_name": "CED,CUTTACK",
+      "sub_division_name": "CHOUDWAR",
+      "section_name": "CHOUDWAR",
+      "segment_rural_urban": "RURAL",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle - I ,Bhubaneswar",
+      "division_name": "BCDD-2 ,BHUBANESWAR",
+      "sub_division_name": "KHANDAGIRI",
+      "section_name": "DUMUDUMA",
+      "segment_rural_urban": "URBAN",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle - I ,Bhubaneswar",
+      "division_name": "BED,BHUBANESWAR",
+      "sub_division_name": "RASULGARH",
+      "section_name": "Rasulagarh S/O",
+      "segment_rural_urban": "URBAN",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle - II ,Bhubaneswar",
+      "division_name": "PED,PURI",
+      "sub_division_name": "PURI-I",
+      "section_name": "KACHERI",
+      "segment_rural_urban": "URBAN",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle - II ,Bhubaneswar",
+      "division_name": "PED,PURI",
+      "sub_division_name": "PURI-II",
+      "section_name": "SADAR",
+      "segment_rural_urban": "RURAL",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle,Dhenkanal",
+      "division_name": "DED,DHENKANAL",
+      "sub_division_name": "DHENKANAL Sub Div",
+      "section_name": "DKL SEC-II",
+      "segment_rural_urban": "RURAL",
+      "reference_version": "synthetic-dev-v1"
+    },
+    {
+      "discom": "TPCODL",
+      "circle_name": "Electrical Circle,Paradeep",
+      "division_name": "PDP,PARADEEP",
+      "sub_division_name": "PARADEEP",
+      "section_name": "BHUTAMUNDAI",
+      "segment_rural_urban": "RURAL",
+      "reference_version": "synthetic-dev-v1"
+    }
+  ],
+  "sla_rules": [
+    {
+      "rule_id": "RULE-NPS-URBAN-6H",
+      "complaint_type": "No Power Supply-Individual",
+      "complaint_sub_type": "No Power Supply-Individual",
+      "segment_rural_urban": "URBAN",
+      "description_of_complaint": "Normal Fuse-off / Individual No Power Supply — Town/Cities (within 6 hours)",
+      "specified_period": "6 Hrs",
+      "sla_hours": 6.0,
+      "rule_reference": "OERC / response_time_rules (Town/Cities 6 Hrs)"
+    },
+    {
+      "rule_id": "RULE-NPS-RURAL-24H",
+      "complaint_type": "No Power Supply-Individual",
+      "complaint_sub_type": "No Power Supply-Individual",
+      "segment_rural_urban": "RURAL",
+      "description_of_complaint": "Normal Fuse-off / Individual No Power Supply — Rural (within 24 hours)",
+      "specified_period": "24 Hrs",
+      "sla_hours": 24.0,
+      "rule_reference": "OERC / response_time_rules (Rural 24 Hrs)"
+    },
+    {
+      "rule_id": "RULE-AREA-URBAN-12H",
+      "complaint_type": "No Power Supply-Area",
+      "complaint_sub_type": "No Power Supply-Area",
+      "segment_rural_urban": "URBAN",
+      "description_of_complaint": "Line Break down / Area Supply — Town/Cities (within 12 hours)",
+      "specified_period": "12 Hrs",
+      "sla_hours": 12.0,
+      "rule_reference": "OERC / response_time_rules (Town/Cities 12 Hrs)"
+    },
+    {
+      "rule_id": "RULE-AREA-RURAL-48H",
+      "complaint_type": "No Power Supply-Area",
+      "complaint_sub_type": "No Power Supply-Area",
+      "segment_rural_urban": "RURAL",
+      "description_of_complaint": "Line Break down / Area Supply — Rural (within 48 hours)",
+      "specified_period": "48 Hrs",
+      "sla_hours": 48.0,
+      "rule_reference": "OERC / response_time_rules (Rural 48 Hrs)"
+    },
+    {
+      "rule_id": "RULE-VOLTAGE-15D",
+      "complaint_type": "Supply Issues",
+      "complaint_sub_type": null,
+      "segment_rural_urban": null,
+      "description_of_complaint": "Improve the voltage variation within 15 days of original complaint if no expansion/enhancement of network is involved",
+      "specified_period": "15 days",
+      "sla_hours": 360.0,
+      "rule_reference": "OERC / response_time_rules (15 days)"
+    },
+    {
+      "rule_id": "RULE-METER-BURNT-15D",
+      "complaint_type": "Meter Management",
+      "complaint_sub_type": "Meter Burnt",
+      "segment_rural_urban": null,
+      "description_of_complaint": "Replacement of burnt meters (within 15 days of receiving payment / 30 working days if not attributable to consumer)",
+      "specified_period": "15 days",
+      "sla_hours": 360.0,
+      "rule_reference": "OERC / response_time_rules (15 days / 30 working days)"
+    },
+    {
+      "rule_id": "RULE-METER-FAULTY-30D",
+      "complaint_type": "Meter Management",
+      "complaint_sub_type": "Meter Faulty",
+      "segment_rural_urban": null,
+      "description_of_complaint": "Complaints about meter (statutory inspection/replacement period)",
+      "specified_period": "30 working days",
+      "sla_hours": 720.0,
+      "rule_reference": "OERC / response_time_rules (30 working days)"
+    },
+    {
+      "rule_id": "RULE-BILL-30D",
+      "complaint_type": "Billing Matters",
+      "complaint_sub_type": null,
+      "segment_rural_urban": null,
+      "description_of_complaint": "Resolve the complaint regarding electricity bills",
+      "specified_period": "30 days",
+      "sla_hours": 720.0,
+      "rule_reference": "OERC / response_time_rules (30 days)"
+    },
+    {
+      "rule_id": "RULE-READING-30D",
+      "complaint_type": "Meter Reading",
+      "complaint_sub_type": "Wrong Reading",
+      "segment_rural_urban": null,
+      "description_of_complaint": "Complaints about meter / wrong reading",
+      "specified_period": "30 days",
+      "sla_hours": 720.0,
+      "rule_reference": "OERC / response_time_rules (30 days)"
+    },
+    {
+      "rule_id": "RULE-EMERGENCY-IMMEDIATE",
+      "complaint_type": "Emergency",
+      "complaint_sub_type": "Fire/Accident/Hospital Electricity Issue",
+      "segment_rural_urban": null,
+      "description_of_complaint": "Electrical fire, accident, snapped live wire, or hospital electricity emergency",
+      "specified_period": "Immediate / 2 Hrs",
+      "sla_hours": 2.0,
+      "rule_reference": "WattNEXT Safety Overlay Policy"
+    }
+  ]
+}

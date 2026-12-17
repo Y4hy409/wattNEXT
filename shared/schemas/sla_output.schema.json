@@ -1,0 +1,91 @@
+{
+  "properties": {
+    "estimated_resolution_hours": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Estimated Resolution Hours"
+    },
+    "sla_deadline": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sla Deadline"
+    },
+    "sla_breach_risk": {
+      "default": "unknown",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "unknown"
+      ],
+      "title": "Sla Breach Risk",
+      "type": "string"
+    },
+    "risk_probability": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Risk Probability"
+    },
+    "confidence": {
+      "default": "low",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Confidence",
+      "type": "string"
+    },
+    "rule_reference": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rule Reference"
+    },
+    "needs_human_review": {
+      "default": true,
+      "title": "Needs Human Review",
+      "type": "boolean"
+    },
+    "model_version": {
+      "default": "stub-integration-v1",
+      "title": "Model Version",
+      "type": "string"
+    },
+    "is_stub": {
+      "default": false,
+      "title": "Is Stub",
+      "type": "boolean"
+    }
+  },
+  "title": "SlaPredictionOutput",
+  "type": "object"
+}

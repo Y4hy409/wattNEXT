@@ -1,0 +1,1 @@
+"""Module integration adapters package."""
