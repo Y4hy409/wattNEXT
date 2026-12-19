@@ -299,3 +299,32 @@ class TreeBreachClassifier:
         if self.calibrator_ is not None:
             return np.clip(self.calibrator_.predict(raw_prob), 0.0, 1.0)
         return np.clip(raw_prob, 0.0, 1.0)
+
+
+class BlendedBreachClassifier:
+    """Soft-voting probability blend of multiple trained SLA breach classifiers."""
+
+    def __init__(
+        self,
+        models: list[TreeBreachClassifier],
+        weights: list[float] | None = None,
+    ) -> None:
+        if not models:
+            raise ValueError("BlendedBreachClassifier requires at least one model.")
+        self.models = models
+        if weights is None:
+            self.weights = [1.0 / len(models)] * len(models)
+        else:
+            total = sum(weights)
+            self.weights = [float(w) / total for w in weights]
+
+    def predict_proba(
+        self,
+        df: pd.DataFrame,
+        type_col: str = "complaint_type",
+        subtype_col: str = "complaint_sub_type",
+    ) -> np.ndarray:
+        blended = np.zeros(len(df), dtype=np.float64)
+        for model, w in zip(self.models, self.weights):
+            blended += w * model.predict_proba(df, type_col=type_col, subtype_col=subtype_col)
+        return np.clip(blended, 0.0, 1.0)
