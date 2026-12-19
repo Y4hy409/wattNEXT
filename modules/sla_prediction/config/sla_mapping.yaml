@@ -1,0 +1,132 @@
+# Explicit, auditable mapping from statement_6 (complaint_type, complaint_sub_type, segment_rural_urban)
+# to rows in the official reference/response_time_rules.parquet file.
+#
+# Rules policy:
+# - Never fabricate a deadline when the official table has no matching row ('missing').
+# - Never silently pick one deadline when multiple official rows with different periods apply ('ambiguous').
+# - Never convert 'working days' to 24-hour calendar days without an official working calendar.
+
+rule_version: "oerc-response-time-rules-v1"
+comparison_convention: "strict_greater_than" # breach iff actual_resolution_hours > applicable_sla_hours
+
+# Canonical rule definitions extracted from response_time_rules.parquet by section + row pattern
+canonical_rules:
+  normal_fuse_off_urban:
+    section_pattern: "Normal Fuse-off"
+    description_pattern: "Town/ Cities"
+    expected_period: "6 Hrs"
+  normal_fuse_off_rural:
+    section_pattern: "Normal Fuse-off"
+    description_pattern: "Rural"
+    expected_period: "24 Hrs"
+  line_breakdown_urban:
+    section_pattern: "Line Break down"
+    description_pattern: "Town/ Cities"
+    expected_period: "12 Hrs"
+  line_breakdown_rural:
+    section_pattern: "Line Break down"
+    description_pattern: "Rural"
+    expected_period: "24 Hrs"
+  major_breakdown_urban:
+    section_pattern: "Major Break - Down"
+    description_pattern: "Town/ Cities"
+    expected_period: "24 Hrs"
+  major_breakdown_rural:
+    section_pattern: "Major Break - Down"
+    description_pattern: "Rural"
+    expected_period: "48 Hrs"
+  dt_failure_urban:
+    section_pattern: "Distribution Transformer failure"
+    description_pattern: "Town/ Cities"
+    expected_period: "24 hrs"
+  dt_failure_rural:
+    section_pattern: "Distribution Transformer failure"
+    description_pattern: "Rural"
+    expected_period: "48 Hrs"
+  voltage_no_expansion:
+    section_pattern: "Voltage Beyond Prescribed Limit"
+    description_pattern: "no expansion"
+    expected_period: "15 days"
+  voltage_11kv:
+    section_pattern: "Voltage Beyond Prescribed Limit"
+    description_pattern: "11 kv"
+    expected_period: "120 days"
+  voltage_33kv:
+    section_pattern: "Voltage Beyond Prescribed Limit"
+    description_pattern: "33 kv"
+    expected_period: "180 days"
+  burnt_meter_not_consumer:
+    section_pattern: "Complaints about meter"
+    description_pattern: "not attributable to consumer"
+    expected_period: "30 working days"
+  burnt_meter_other:
+    section_pattern: "Complaints about meter"
+    description_pattern: "all other cases"
+    expected_period: "15 days"
+  billing_dispute:
+    section_pattern: "bills"
+    description_pattern: "electricity bills"
+    expected_period: "30 days"
+
+# Mapping from normalized dataset keys to canonical rule keys
+taxonomy_mappings:
+  - complaint_type: "No Power Supply-Individual"
+    complaint_sub_type: "No Power Supply-Individual"
+    segment_rural_urban: "URBAN"
+    candidate_rules: ["normal_fuse_off_urban"]
+    notes: "Direct match to Normal Fuse-off in Town/Cities (6 Hrs)."
+
+  - complaint_type: "No Power Supply-Individual"
+    complaint_sub_type: "No Power Supply-Individual"
+    segment_rural_urban: "RURAL"
+    candidate_rules: ["normal_fuse_off_rural"]
+    notes: "Direct match to Normal Fuse-off in Rural (24 Hrs)."
+
+  - complaint_type: "No Power Supply-Area"
+    complaint_sub_type: "No Power Supply-Area"
+    segment_rural_urban: "URBAN"
+    candidate_rules: ["line_breakdown_urban", "major_breakdown_urban", "dt_failure_urban"]
+    notes: "Ambiguous in intake data: could be Line Breakdown (12 Hrs), Major Breakdown (24 Hrs), or DT failure (24 hrs)."
+
+  - complaint_type: "No Power Supply-Area"
+    complaint_sub_type: "No Power Supply-Area"
+    segment_rural_urban: "RURAL"
+    candidate_rules: ["line_breakdown_rural", "major_breakdown_rural", "dt_failure_rural"]
+    notes: "Ambiguous in intake data: could be Line Breakdown (24 Hrs), Major Breakdown (48 Hrs), or DT failure (48 Hrs)."
+
+  - complaint_type: "Supply Issues"
+    complaint_sub_type: null
+    segment_rural_urban: null
+    candidate_rules: ["voltage_no_expansion", "voltage_11kv", "voltage_33kv"]
+    notes: "Ambiguous: Voltage Beyond Prescribed Limit depends on network expansion/voltage level (15 days vs 120 days vs 180 days)."
+
+  - complaint_type: "Meter Management"
+    complaint_sub_type: "Meter Burnt"
+    segment_rural_urban: null
+    candidate_rules: ["burnt_meter_not_consumer", "burnt_meter_other"]
+    notes: "Ambiguous: 30 working days (non-consumer fault) vs 15 days (after payment); also uses working days."
+
+  - complaint_type: "Meter Management"
+    complaint_sub_type: "Meter Faulty"
+    segment_rural_urban: null
+    candidate_rules: []
+    notes: "Missing in official response_time_rules.parquet (only burnt meter replacement is listed)."
+
+  - complaint_type: "Billing Matters"
+    complaint_sub_type: null
+    segment_rural_urban: null
+    candidate_rules: ["billing_dispute"]
+    notes: "Direct match to Resolve the complaint regarding electricity bills (30 days)."
+
+  - complaint_type: "Meter Reading"
+    complaint_sub_type: "Wrong Reading"
+    segment_rural_urban: null
+    candidate_rules: []
+    notes: "Missing in official response_time_rules.parquet."
+
+  - complaint_type: "Emergency"
+    complaint_sub_type: null
+    segment_rural_urban: null
+    candidate_rules: []
+    notes: "Not in OERC response_time_rules.parquet; handled separately by safety/urgency priority overlay."
+

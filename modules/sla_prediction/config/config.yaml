@@ -1,0 +1,62 @@
+# Member 3 Configuration (WattNEXT — Kameshwar S)
+
+data:
+  statement_6_dir: "e:/wattNEXT-main/drive-download-20261217T153106Z-1-001"
+  train_file: "train/complaints.parquet"
+  val_file: "val/complaints.parquet"
+  test_file: "test/complaints.parquet"
+  rules_file: "reference/response_time_rules.parquet"
+  timezone: "Asia/Kolkata"
+
+chronological_split:
+  train_start: "2025-04-01"
+  train_end: "2025-11-30"
+  val_start: "2025-12-01"
+  val_end: "2026-01-31"
+  test_start: "2026-02-01"
+  test_end: "2026-03-31"
+
+target:
+  resolved_statuses:
+    - "Notification Closed"
+    - "Notification Process Complete"
+  cancelled_statuses:
+    - "Notification Cancelled"
+  pending_statuses:
+    - "Notification on Hold"
+    - "Returned to MBC"
+    - "Service Order Creation Pending"
+    - "Service Ord. Execution Pending"
+    - "Proceed without SO"
+    - "Service Ord Data Entry Pending"
+  min_valid_hours: 0.0
+
+features:
+  intake_categorical:
+    - "source"
+    - "circle_name"
+    - "division_name"
+    - "sub_division_name"
+    - "section_name"
+    - "segment_rural_urban"
+    - "category"
+  member1_categorical:
+    - "complaint_type"
+    - "complaint_sub_type"
+  withheld_in_test:
+    - "complaint_type"
+    - "complaint_sub_type"
+    - "complaint_status"
+    - "completion_by_date"
+    - "completion_time"
+    - "office_that_resolved_it"
+
+training:
+  random_seed: 42
+  regression_target: "actual_resolution_hours"
+  use_log1p_target: true
+  # Sample cap only if memory constrained; null = use full training set
+  max_train_rows: null
+
+model_version: "member3-v1.0.0"
+

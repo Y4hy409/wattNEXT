@@ -1,0 +1,22 @@
+# Configurable SLA Risk Thresholds & Escalation Policy (Member 3)
+# Thresholds are technical operational defaults validated against chronological validation data,
+# NOT claims about official utility policy.
+
+risk_tiers:
+  # Probability thresholds on calibrated P(SLA breach) in [0, 1]
+  low_max_probability: 0.35
+  medium_max_probability: 0.65
+  score_scale: 100 # risk_score = round(sla_breach_probability * 100, 2)
+
+escalation_policy:
+  # Ratio = (elapsed_hours + predicted_remaining_or_total_hours) / applicable_sla_hours
+  # When elapsed_hours == 0 (at intake), ratio = predicted_resolution_hours / applicable_sla_hours
+  monitor_probability_threshold: 0.35
+  officer_probability_threshold: 0.65
+  supervisor_probability_threshold: 0.85
+  supervisor_duration_ratio_threshold: 1.50
+  officer_duration_ratio_threshold: 1.00
+  monitor_duration_ratio_threshold: 0.75
+  # Note: Safety/urgency flags (e.g. Emergency / safety_flag=True) are surfaced separately
+  # and must never be conflated with SLA breach probability.
+

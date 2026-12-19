@@ -1,0 +1,1856 @@
+{
+  "data_dir": "e:\\wattNEXT-main\\drive-download-20261217T153106Z-1-001",
+  "files_discovered": [
+    {
+      "relative_path": "DATA_DICTIONARY.md",
+      "suffix": ".md",
+      "size_bytes": 2183
+    },
+    {
+      "relative_path": "readable/response_time_rules.csv",
+      "suffix": ".csv",
+      "size_bytes": 1160
+    },
+    {
+      "relative_path": "readable/response_time_rules_table.md",
+      "suffix": ".md",
+      "size_bytes": 1490
+    },
+    {
+      "relative_path": "readable/test_complaints.csv",
+      "suffix": ".csv",
+      "size_bytes": 16558975
+    },
+    {
+      "relative_path": "README.md",
+      "suffix": ".md",
+      "size_bytes": 2364
+    },
+    {
+      "relative_path": "reference/response_time_rules.csv",
+      "suffix": ".csv",
+      "size_bytes": 1160
+    },
+    {
+      "relative_path": "reference/response_time_rules.parquet",
+      "suffix": ".parquet",
+      "size_bytes": 1149
+    },
+    {
+      "relative_path": "samples/complaints.csv",
+      "suffix": ".csv",
+      "size_bytes": 122323
+    },
+    {
+      "relative_path": "samples/response_time_rules.csv",
+      "suffix": ".csv",
+      "size_bytes": 1160
+    },
+    {
+      "relative_path": "test/complaints.csv",
+      "suffix": ".csv",
+      "size_bytes": 16558975
+    },
+    {
+      "relative_path": "test/complaints.parquet",
+      "suffix": ".parquet",
+      "size_bytes": 825828
+    },
+    {
+      "relative_path": "train/complaints.csv",
+      "suffix": ".csv",
+      "size_bytes": 181703499
+    },
+    {
+      "relative_path": "train/complaints.parquet",
+      "suffix": ".parquet",
+      "size_bytes": 8230351
+    },
+    {
+      "relative_path": "val/complaints.csv",
+      "suffix": ".csv",
+      "size_bytes": 22596411
+    },
+    {
+      "relative_path": "val/complaints.parquet",
+      "suffix": ".parquet",
+      "size_bytes": 1036258
+    }
+  ],
+  "splits": {
+    "train": {
+      "row_count": 742132,
+      "column_count": 16,
+      "columns": [
+        {
+          "name": "complaint_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_date",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "complaint_time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_sub_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "completion_by_date",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completion_time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "circle_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "division_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sub_division_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "section_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "segment_rural_urban",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "office_that_resolved_it",
+          "type": "VARCHAR"
+        }
+      ],
+      "missing": {
+        "complaint_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_date": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_time": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "source": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_type": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_sub_type": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_status": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "completion_by_date": {
+          "null_count": 61,
+          "null_pct": 0.0082,
+          "empty_string_count": 0
+        },
+        "completion_time": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "circle_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "division_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "sub_division_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "section_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "segment_rural_urban": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "category": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "office_that_resolved_it": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        }
+      },
+      "duplicate_complaint_id_count": 0,
+      "distinct_complaint_id_count": 742132,
+      "date_range": {
+        "min_complaint_date": "2025-04-01 00:00:00",
+        "max_complaint_date": "2025-11-30 00:00:00",
+        "invalid_registration_timestamp_count": 0
+      },
+      "frequencies": {
+        "complaint_status": [
+          {
+            "value": "Notification Closed",
+            "count": 738467,
+            "pct": 99.5062
+          },
+          {
+            "value": "Notification Cancelled",
+            "count": 3480,
+            "pct": 0.4689
+          },
+          {
+            "value": "Notification Process Complete",
+            "count": 124,
+            "pct": 0.0167
+          },
+          {
+            "value": "Notification on Hold",
+            "count": 36,
+            "pct": 0.0049
+          },
+          {
+            "value": "Returned to MBC",
+            "count": 17,
+            "pct": 0.0023
+          },
+          {
+            "value": "Service Order Creation Pending",
+            "count": 4,
+            "pct": 0.0005
+          },
+          {
+            "value": "Proceed without SO",
+            "count": 3,
+            "pct": 0.0004
+          },
+          {
+            "value": "Service Ord Data Entry Pending",
+            "count": 1,
+            "pct": 0.0001
+          }
+        ],
+        "source": [
+          {
+            "value": "Call Centre",
+            "count": 491676,
+            "pct": 66.2518
+          },
+          {
+            "value": "IVRS",
+            "count": 96132,
+            "pct": 12.9535
+          },
+          {
+            "value": "Mobile Application",
+            "count": 65465,
+            "pct": 8.8212
+          },
+          {
+            "value": "Fuse Call Centre",
+            "count": 35429,
+            "pct": 4.7739
+          },
+          {
+            "value": "Customer Care Centre",
+            "count": 25838,
+            "pct": 3.4816
+          },
+          {
+            "value": "Website",
+            "count": 15549,
+            "pct": 2.0952
+          },
+          {
+            "value": "Chat Bot",
+            "count": 10392,
+            "pct": 1.4003
+          },
+          {
+            "value": "Social Media",
+            "count": 1199,
+            "pct": 0.1616
+          },
+          {
+            "value": "E-Mail",
+            "count": 432,
+            "pct": 0.0582
+          },
+          {
+            "value": "WhatsApp",
+            "count": 20,
+            "pct": 0.0027
+          }
+        ],
+        "segment_rural_urban": [
+          {
+            "value": "RURAL",
+            "count": 473308,
+            "pct": 63.7768
+          },
+          {
+            "value": "URBAN",
+            "count": 268824,
+            "pct": 36.2232
+          }
+        ],
+        "complaint_type": [
+          {
+            "value": "No Power Supply-Individual",
+            "count": 380939,
+            "pct": 51.3304
+          },
+          {
+            "value": "No Power Supply-Area",
+            "count": 236897,
+            "pct": 31.9211
+          },
+          {
+            "value": "Supply Issues",
+            "count": 95726,
+            "pct": 12.8988
+          },
+          {
+            "value": "Meter Management",
+            "count": 21347,
+            "pct": 2.8764
+          },
+          {
+            "value": "Billing Matters",
+            "count": 5264,
+            "pct": 0.7093
+          },
+          {
+            "value": "Emergency",
+            "count": 1437,
+            "pct": 0.1936
+          },
+          {
+            "value": "Meter Reading",
+            "count": 522,
+            "pct": 0.0703
+          }
+        ],
+        "complaint_sub_type": [
+          {
+            "value": "No Power Supply-Individual",
+            "count": 380939,
+            "pct": 51.3304
+          },
+          {
+            "value": "No Power Supply-Area",
+            "count": 236897,
+            "pct": 31.9211
+          },
+          {
+            "value": "Low Voltage",
+            "count": 64270,
+            "pct": 8.6602
+          },
+          {
+            "value": "Voltage Fluctuation",
+            "count": 29334,
+            "pct": 3.9527
+          },
+          {
+            "value": "Meter Faulty",
+            "count": 17480,
+            "pct": 2.3554
+          },
+          {
+            "value": "Bill Revision",
+            "count": 5205,
+            "pct": 0.7014
+          },
+          {
+            "value": "Meter Burnt",
+            "count": 3867,
+            "pct": 0.5211
+          },
+          {
+            "value": "High Voltage",
+            "count": 2122,
+            "pct": 0.2859
+          },
+          {
+            "value": "Fire/Accident/Hospital Electricity Issue",
+            "count": 1437,
+            "pct": 0.1936
+          },
+          {
+            "value": "Wrong Reading",
+            "count": 522,
+            "pct": 0.0703
+          },
+          {
+            "value": "Arrears wrong",
+            "count": 59,
+            "pct": 0.008
+          }
+        ],
+        "category": [
+          {
+            "value": "DOM_OTH",
+            "count": 651945,
+            "pct": 87.8476
+          },
+          {
+            "value": "LT_GENPRPS",
+            "count": 70920,
+            "pct": 9.5563
+          },
+          {
+            "value": "LT_PMP_AGR",
+            "count": 5093,
+            "pct": 0.6863
+          },
+          {
+            "value": "LT_ALD_AGR",
+            "count": 3851,
+            "pct": 0.5189
+          },
+          {
+            "value": "SIP<22KVA",
+            "count": 2985,
+            "pct": 0.4022
+          },
+          {
+            "value": "LT_SPBLPRS",
+            "count": 2600,
+            "pct": 0.3503
+          },
+          {
+            "value": "MIP<110KVA",
+            "count": 1143,
+            "pct": 0.154
+          },
+          {
+            "value": "HT_IND_M",
+            "count": 872,
+            "pct": 0.1175
+          },
+          {
+            "value": "HTGNPR<110",
+            "count": 631,
+            "pct": 0.085
+          },
+          {
+            "value": "BLKSUP_DOM",
+            "count": 578,
+            "pct": 0.0779
+          },
+          {
+            "value": "DKJ",
+            "count": 445,
+            "pct": 0.06
+          },
+          {
+            "value": "HT_ALD_AGR",
+            "count": 311,
+            "pct": 0.0419
+          },
+          {
+            "value": "HTSPPBLPRS",
+            "count": 170,
+            "pct": 0.0229
+          },
+          {
+            "value": "HT_IP_AGRI",
+            "count": 164,
+            "pct": 0.0221
+          },
+          {
+            "value": "HT_PWWSP",
+            "count": 103,
+            "pct": 0.0139
+          },
+          {
+            "value": "LT_PWWSPMP",
+            "count": 79,
+            "pct": 0.0106
+          },
+          {
+            "value": "LT_AGR_IND",
+            "count": 74,
+            "pct": 0.01
+          },
+          {
+            "value": "LT_PUB_LIT",
+            "count": 62,
+            "pct": 0.0084
+          },
+          {
+            "value": "HTMLFT<110",
+            "count": 33,
+            "pct": 0.0044
+          },
+          {
+            "value": "LTOWNC<110",
+            "count": 30,
+            "pct": 0.004
+          },
+          {
+            "value": "HT_ALAG_IN",
+            "count": 20,
+            "pct": 0.0027
+          },
+          {
+            "value": "LT_EV",
+            "count": 12,
+            "pct": 0.0016
+          },
+          {
+            "value": "HT_LRG_IND",
+            "count": 6,
+            "pct": 0.0008
+          },
+          {
+            "value": "HTGNPR>110",
+            "count": 3,
+            "pct": 0.0004
+          },
+          {
+            "value": "LTGNPR>110",
+            "count": 2,
+            "pct": 0.0003
+          }
+        ],
+        "office_that_resolved_it": [
+          {
+            "value": "Section Office",
+            "count": 714999,
+            "pct": 96.3439
+          },
+          {
+            "value": "Meter Management Group",
+            "count": 21347,
+            "pct": 2.8764
+          },
+          {
+            "value": "Billing Group",
+            "count": 5786,
+            "pct": 0.7796
+          }
+        ]
+      },
+      "geography_distinct_counts": {
+        "circles": 5,
+        "divisions": 20,
+        "sub_divisions": 65,
+        "sections": 246
+      },
+      "completion_examples": [],
+      "completion_duration_hours_summary": {
+        "total_rows": 742132,
+        "invalid_ts_rows": 61,
+        "negative_duration_rows": 80,
+        "zero_duration_rows": 0,
+        "positive_duration_rows": 741991,
+        "min_hours": -22.3128,
+        "p25_hours": 6.0175,
+        "median_hours": 24.9519,
+        "mean_hours": 239.0875,
+        "p75_hours": 137.7117,
+        "p95_hours": 1193.5138,
+        "max_hours": 12174.9561
+      },
+      "duration_by_status": [
+        {
+          "status": "Notification Closed",
+          "count": 738467,
+          "null_duration": 0,
+          "negative_duration": 79,
+          "zero_duration": 0,
+          "median_hours": 24.7444
+        },
+        {
+          "status": "Notification Cancelled",
+          "count": 3480,
+          "null_duration": 0,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": 2256.9
+        },
+        {
+          "status": "Notification Process Complete",
+          "count": 124,
+          "null_duration": 0,
+          "negative_duration": 1,
+          "zero_duration": 0,
+          "median_hours": 106.6193
+        },
+        {
+          "status": "Notification on Hold",
+          "count": 36,
+          "null_duration": 36,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Returned to MBC",
+          "count": 17,
+          "null_duration": 17,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Service Order Creation Pending",
+          "count": 4,
+          "null_duration": 4,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Proceed without SO",
+          "count": 3,
+          "null_duration": 3,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Service Ord Data Entry Pending",
+          "count": 1,
+          "null_duration": 1,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        }
+      ],
+      "type_subtype_pairs": [
+        {
+          "complaint_type": "No Power Supply-Individual",
+          "complaint_sub_type": "No Power Supply-Individual",
+          "count": 380939
+        },
+        {
+          "complaint_type": "No Power Supply-Area",
+          "complaint_sub_type": "No Power Supply-Area",
+          "count": 236897
+        },
+        {
+          "complaint_type": "Supply Issues",
+          "complaint_sub_type": "Low Voltage",
+          "count": 64270
+        },
+        {
+          "complaint_type": "Supply Issues",
+          "complaint_sub_type": "Voltage Fluctuation",
+          "count": 29334
+        },
+        {
+          "complaint_type": "Meter Management",
+          "complaint_sub_type": "Meter Faulty",
+          "count": 17480
+        },
+        {
+          "complaint_type": "Billing Matters",
+          "complaint_sub_type": "Bill Revision",
+          "count": 5205
+        },
+        {
+          "complaint_type": "Meter Management",
+          "complaint_sub_type": "Meter Burnt",
+          "count": 3867
+        },
+        {
+          "complaint_type": "Supply Issues",
+          "complaint_sub_type": "High Voltage",
+          "count": 2122
+        },
+        {
+          "complaint_type": "Emergency",
+          "complaint_sub_type": "Fire/Accident/Hospital Electricity Issue",
+          "count": 1437
+        },
+        {
+          "complaint_type": "Meter Reading",
+          "complaint_sub_type": "Wrong Reading",
+          "count": 522
+        },
+        {
+          "complaint_type": "Billing Matters",
+          "complaint_sub_type": "Arrears wrong",
+          "count": 59
+        }
+      ]
+    },
+    "val": {
+      "row_count": 91685,
+      "column_count": 16,
+      "columns": [
+        {
+          "name": "complaint_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_date",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "complaint_time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_sub_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "completion_by_date",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completion_time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "circle_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "division_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sub_division_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "section_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "segment_rural_urban",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "office_that_resolved_it",
+          "type": "VARCHAR"
+        }
+      ],
+      "missing": {
+        "complaint_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_date": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_time": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "source": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_type": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_sub_type": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_status": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "completion_by_date": {
+          "null_count": 72,
+          "null_pct": 0.0785,
+          "empty_string_count": 0
+        },
+        "completion_time": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "circle_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "division_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "sub_division_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "section_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "segment_rural_urban": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "category": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "office_that_resolved_it": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        }
+      },
+      "duplicate_complaint_id_count": 0,
+      "distinct_complaint_id_count": 91685,
+      "date_range": {
+        "min_complaint_date": "2025-12-01 00:00:00",
+        "max_complaint_date": "2026-01-31 00:00:00",
+        "invalid_registration_timestamp_count": 0
+      },
+      "frequencies": {
+        "complaint_status": [
+          {
+            "value": "Notification Closed",
+            "count": 90960,
+            "pct": 99.2092
+          },
+          {
+            "value": "Notification Cancelled",
+            "count": 633,
+            "pct": 0.6904
+          },
+          {
+            "value": "Notification on Hold",
+            "count": 45,
+            "pct": 0.0491
+          },
+          {
+            "value": "Notification Process Complete",
+            "count": 20,
+            "pct": 0.0218
+          },
+          {
+            "value": "Returned to MBC",
+            "count": 19,
+            "pct": 0.0207
+          },
+          {
+            "value": "Service Order Creation Pending",
+            "count": 4,
+            "pct": 0.0044
+          },
+          {
+            "value": "Service Ord. Execution Pending",
+            "count": 2,
+            "pct": 0.0022
+          },
+          {
+            "value": "Proceed without SO",
+            "count": 1,
+            "pct": 0.0011
+          },
+          {
+            "value": "Service Ord Data Entry Pending",
+            "count": 1,
+            "pct": 0.0011
+          }
+        ],
+        "source": [
+          {
+            "value": "Call Centre",
+            "count": 55776,
+            "pct": 60.8344
+          },
+          {
+            "value": "Mobile Application",
+            "count": 9771,
+            "pct": 10.6571
+          },
+          {
+            "value": "IVRS",
+            "count": 9342,
+            "pct": 10.1892
+          },
+          {
+            "value": "Fuse Call Centre",
+            "count": 7355,
+            "pct": 8.022
+          },
+          {
+            "value": "Customer Care Centre",
+            "count": 5656,
+            "pct": 6.1689
+          },
+          {
+            "value": "Website",
+            "count": 2482,
+            "pct": 2.7071
+          },
+          {
+            "value": "Chat Bot",
+            "count": 1197,
+            "pct": 1.3056
+          },
+          {
+            "value": "E-Mail",
+            "count": 51,
+            "pct": 0.0556
+          },
+          {
+            "value": "Social Media",
+            "count": 50,
+            "pct": 0.0545
+          },
+          {
+            "value": "WhatsApp",
+            "count": 5,
+            "pct": 0.0055
+          }
+        ],
+        "segment_rural_urban": [
+          {
+            "value": "RURAL",
+            "count": 63434,
+            "pct": 69.1869
+          },
+          {
+            "value": "URBAN",
+            "count": 28251,
+            "pct": 30.8131
+          }
+        ],
+        "complaint_type": [
+          {
+            "value": "No Power Supply-Individual",
+            "count": 54535,
+            "pct": 59.4808
+          },
+          {
+            "value": "No Power Supply-Area",
+            "count": 22094,
+            "pct": 24.0977
+          },
+          {
+            "value": "Supply Issues",
+            "count": 8771,
+            "pct": 9.5665
+          },
+          {
+            "value": "Meter Management",
+            "count": 5225,
+            "pct": 5.6989
+          },
+          {
+            "value": "Billing Matters",
+            "count": 736,
+            "pct": 0.8027
+          },
+          {
+            "value": "Emergency",
+            "count": 225,
+            "pct": 0.2454
+          },
+          {
+            "value": "Meter Reading",
+            "count": 99,
+            "pct": 0.108
+          }
+        ],
+        "complaint_sub_type": [
+          {
+            "value": "No Power Supply-Individual",
+            "count": 54535,
+            "pct": 59.4808
+          },
+          {
+            "value": "No Power Supply-Area",
+            "count": 22094,
+            "pct": 24.0977
+          },
+          {
+            "value": "Low Voltage",
+            "count": 5137,
+            "pct": 5.6029
+          },
+          {
+            "value": "Meter Faulty",
+            "count": 4614,
+            "pct": 5.0324
+          },
+          {
+            "value": "Voltage Fluctuation",
+            "count": 3370,
+            "pct": 3.6756
+          },
+          {
+            "value": "Bill Revision",
+            "count": 719,
+            "pct": 0.7842
+          },
+          {
+            "value": "Meter Burnt",
+            "count": 611,
+            "pct": 0.6664
+          },
+          {
+            "value": "High Voltage",
+            "count": 264,
+            "pct": 0.2879
+          },
+          {
+            "value": "Fire/Accident/Hospital Electricity Issue",
+            "count": 225,
+            "pct": 0.2454
+          },
+          {
+            "value": "Wrong Reading",
+            "count": 99,
+            "pct": 0.108
+          },
+          {
+            "value": "Arrears wrong",
+            "count": 17,
+            "pct": 0.0185
+          }
+        ],
+        "category": [
+          {
+            "value": "DOM_OTH",
+            "count": 79766,
+            "pct": 87.0001
+          },
+          {
+            "value": "LT_GENPRPS",
+            "count": 8879,
+            "pct": 9.6842
+          },
+          {
+            "value": "LT_PMP_AGR",
+            "count": 1025,
+            "pct": 1.118
+          },
+          {
+            "value": "LT_ALD_AGR",
+            "count": 673,
+            "pct": 0.734
+          },
+          {
+            "value": "SIP<22KVA",
+            "count": 372,
+            "pct": 0.4057
+          },
+          {
+            "value": "LT_SPBLPRS",
+            "count": 309,
+            "pct": 0.337
+          },
+          {
+            "value": "MIP<110KVA",
+            "count": 177,
+            "pct": 0.1931
+          },
+          {
+            "value": "HT_IND_M",
+            "count": 129,
+            "pct": 0.1407
+          },
+          {
+            "value": "DKJ",
+            "count": 104,
+            "pct": 0.1134
+          },
+          {
+            "value": "HTGNPR<110",
+            "count": 68,
+            "pct": 0.0742
+          },
+          {
+            "value": "BLKSUP_DOM",
+            "count": 45,
+            "pct": 0.0491
+          },
+          {
+            "value": "HT_ALD_AGR",
+            "count": 30,
+            "pct": 0.0327
+          },
+          {
+            "value": "HT_IP_AGRI",
+            "count": 28,
+            "pct": 0.0305
+          },
+          {
+            "value": "HTSPPBLPRS",
+            "count": 27,
+            "pct": 0.0294
+          },
+          {
+            "value": "LT_AGR_IND",
+            "count": 14,
+            "pct": 0.0153
+          },
+          {
+            "value": "HT_PWWSP",
+            "count": 13,
+            "pct": 0.0142
+          },
+          {
+            "value": "LT_PWWSPMP",
+            "count": 12,
+            "pct": 0.0131
+          },
+          {
+            "value": "LT_PUB_LIT",
+            "count": 7,
+            "pct": 0.0076
+          },
+          {
+            "value": "HTMLFT<110",
+            "count": 2,
+            "pct": 0.0022
+          },
+          {
+            "value": "LT_EV",
+            "count": 2,
+            "pct": 0.0022
+          },
+          {
+            "value": "HT_ALAG_IN",
+            "count": 1,
+            "pct": 0.0011
+          },
+          {
+            "value": "HT_LRG_IND",
+            "count": 1,
+            "pct": 0.0011
+          },
+          {
+            "value": "LTOWNC<110",
+            "count": 1,
+            "pct": 0.0011
+          }
+        ],
+        "office_that_resolved_it": [
+          {
+            "value": "Section Office",
+            "count": 85625,
+            "pct": 93.3904
+          },
+          {
+            "value": "Meter Management Group",
+            "count": 5225,
+            "pct": 5.6989
+          },
+          {
+            "value": "Billing Group",
+            "count": 835,
+            "pct": 0.9107
+          }
+        ]
+      },
+      "geography_distinct_counts": {
+        "circles": 5,
+        "divisions": 20,
+        "sub_divisions": 65,
+        "sections": 246
+      },
+      "completion_examples": [],
+      "completion_duration_hours_summary": {
+        "total_rows": 91685,
+        "invalid_ts_rows": 72,
+        "negative_duration_rows": 11,
+        "zero_duration_rows": 0,
+        "positive_duration_rows": 91602,
+        "min_hours": -18.4844,
+        "p25_hours": 5.7936,
+        "median_hours": 25.3706,
+        "mean_hours": 133.5102,
+        "p75_hours": 87.7144,
+        "p95_hours": 601.4512,
+        "max_hours": 8053.1633
+      },
+      "duration_by_status": [
+        {
+          "status": "Notification Closed",
+          "count": 90960,
+          "null_duration": 0,
+          "negative_duration": 11,
+          "zero_duration": 0,
+          "median_hours": 25.1482
+        },
+        {
+          "status": "Notification Cancelled",
+          "count": 633,
+          "null_duration": 0,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": 3980.4828
+        },
+        {
+          "status": "Notification on Hold",
+          "count": 45,
+          "null_duration": 45,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Notification Process Complete",
+          "count": 20,
+          "null_duration": 0,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": 6942.5749
+        },
+        {
+          "status": "Returned to MBC",
+          "count": 19,
+          "null_duration": 19,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Service Order Creation Pending",
+          "count": 4,
+          "null_duration": 4,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Service Ord. Execution Pending",
+          "count": 2,
+          "null_duration": 2,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Proceed without SO",
+          "count": 1,
+          "null_duration": 1,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        },
+        {
+          "status": "Service Ord Data Entry Pending",
+          "count": 1,
+          "null_duration": 1,
+          "negative_duration": 0,
+          "zero_duration": 0,
+          "median_hours": null
+        }
+      ],
+      "type_subtype_pairs": [
+        {
+          "complaint_type": "No Power Supply-Individual",
+          "complaint_sub_type": "No Power Supply-Individual",
+          "count": 54535
+        },
+        {
+          "complaint_type": "No Power Supply-Area",
+          "complaint_sub_type": "No Power Supply-Area",
+          "count": 22094
+        },
+        {
+          "complaint_type": "Supply Issues",
+          "complaint_sub_type": "Low Voltage",
+          "count": 5137
+        },
+        {
+          "complaint_type": "Meter Management",
+          "complaint_sub_type": "Meter Faulty",
+          "count": 4614
+        },
+        {
+          "complaint_type": "Supply Issues",
+          "complaint_sub_type": "Voltage Fluctuation",
+          "count": 3370
+        },
+        {
+          "complaint_type": "Billing Matters",
+          "complaint_sub_type": "Bill Revision",
+          "count": 719
+        },
+        {
+          "complaint_type": "Meter Management",
+          "complaint_sub_type": "Meter Burnt",
+          "count": 611
+        },
+        {
+          "complaint_type": "Supply Issues",
+          "complaint_sub_type": "High Voltage",
+          "count": 264
+        },
+        {
+          "complaint_type": "Emergency",
+          "complaint_sub_type": "Fire/Accident/Hospital Electricity Issue",
+          "count": 225
+        },
+        {
+          "complaint_type": "Meter Reading",
+          "complaint_sub_type": "Wrong Reading",
+          "count": 99
+        },
+        {
+          "complaint_type": "Billing Matters",
+          "complaint_sub_type": "Arrears wrong",
+          "count": 17
+        }
+      ]
+    },
+    "test": {
+      "row_count": 122466,
+      "column_count": 10,
+      "columns": [
+        {
+          "name": "complaint_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "complaint_date",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "complaint_time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "circle_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "division_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sub_division_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "section_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "segment_rural_urban",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        }
+      ],
+      "missing": {
+        "complaint_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_date": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "complaint_time": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "source": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "circle_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "division_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "sub_division_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "section_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "segment_rural_urban": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        },
+        "category": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0
+        }
+      },
+      "duplicate_complaint_id_count": 0,
+      "distinct_complaint_id_count": 122466,
+      "date_range": {
+        "min_complaint_date": "2026-02-01 00:00:00",
+        "max_complaint_date": "2026-03-31 00:00:00",
+        "invalid_registration_timestamp_count": 0
+      },
+      "frequencies": {
+        "source": [
+          {
+            "value": "Call Centre",
+            "count": 76487,
+            "pct": 62.4557
+          },
+          {
+            "value": "Mobile Application",
+            "count": 14602,
+            "pct": 11.9233
+          },
+          {
+            "value": "IVRS",
+            "count": 12932,
+            "pct": 10.5597
+          },
+          {
+            "value": "Fuse Call Centre",
+            "count": 8248,
+            "pct": 6.7349
+          },
+          {
+            "value": "Customer Care Centre",
+            "count": 4398,
+            "pct": 3.5912
+          },
+          {
+            "value": "Website",
+            "count": 3909,
+            "pct": 3.1919
+          },
+          {
+            "value": "Chat Bot",
+            "count": 1729,
+            "pct": 1.4118
+          },
+          {
+            "value": "CCOB",
+            "count": 63,
+            "pct": 0.0514
+          },
+          {
+            "value": "E-Mail",
+            "count": 58,
+            "pct": 0.0474
+          },
+          {
+            "value": "Social Media",
+            "count": 39,
+            "pct": 0.0318
+          },
+          {
+            "value": "WhatsApp",
+            "count": 1,
+            "pct": 0.0008
+          }
+        ],
+        "segment_rural_urban": [
+          {
+            "value": "RURAL",
+            "count": 78449,
+            "pct": 64.0578
+          },
+          {
+            "value": "URBAN",
+            "count": 44017,
+            "pct": 35.9422
+          }
+        ],
+        "category": [
+          {
+            "value": "DOM_OTH",
+            "count": 106365,
+            "pct": 86.8527
+          },
+          {
+            "value": "LT_GENPRPS",
+            "count": 12347,
+            "pct": 10.082
+          },
+          {
+            "value": "LT_PMP_AGR",
+            "count": 1106,
+            "pct": 0.9031
+          },
+          {
+            "value": "LT_ALD_AGR",
+            "count": 759,
+            "pct": 0.6198
+          },
+          {
+            "value": "LT_SPBLPRS",
+            "count": 522,
+            "pct": 0.4262
+          },
+          {
+            "value": "SIP<22KVA",
+            "count": 512,
+            "pct": 0.4181
+          },
+          {
+            "value": "MIP<110KVA",
+            "count": 235,
+            "pct": 0.1919
+          },
+          {
+            "value": "HT_IND_M",
+            "count": 164,
+            "pct": 0.1339
+          },
+          {
+            "value": "DKJ",
+            "count": 110,
+            "pct": 0.0898
+          },
+          {
+            "value": "HTGNPR<110",
+            "count": 98,
+            "pct": 0.08
+          },
+          {
+            "value": "BLKSUP_DOM",
+            "count": 84,
+            "pct": 0.0686
+          },
+          {
+            "value": "HT_ALD_AGR",
+            "count": 46,
+            "pct": 0.0376
+          },
+          {
+            "value": "HT_IP_AGRI",
+            "count": 32,
+            "pct": 0.0261
+          },
+          {
+            "value": "HTSPPBLPRS",
+            "count": 22,
+            "pct": 0.018
+          },
+          {
+            "value": "LT_PUB_LIT",
+            "count": 20,
+            "pct": 0.0163
+          },
+          {
+            "value": "LT_PWWSPMP",
+            "count": 17,
+            "pct": 0.0139
+          },
+          {
+            "value": "HT_PWWSP",
+            "count": 7,
+            "pct": 0.0057
+          },
+          {
+            "value": "HTMLFT<110",
+            "count": 5,
+            "pct": 0.0041
+          },
+          {
+            "value": "LTOWNC<110",
+            "count": 5,
+            "pct": 0.0041
+          },
+          {
+            "value": "LT_AGR_IND",
+            "count": 4,
+            "pct": 0.0033
+          },
+          {
+            "value": "LT_EV",
+            "count": 3,
+            "pct": 0.0024
+          },
+          {
+            "value": "HT_ALAG_IN",
+            "count": 2,
+            "pct": 0.0016
+          },
+          {
+            "value": "ENRGY_ADT",
+            "count": 1,
+            "pct": 0.0008
+          }
+        ]
+      },
+      "geography_distinct_counts": {
+        "circles": 5,
+        "divisions": 20,
+        "sub_divisions": 65,
+        "sections": 246
+      }
+    }
+  },
+  "rules_table": {
+    "row_count": 23,
+    "columns": [
+      {
+        "name": "description_of_complaint",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "specified_period",
+        "type": "VARCHAR"
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 0,
+        "description_of_complaint": "Description of Complaint",
+        "specified_period": "Specified Period"
+      },
+      {
+        "row_index": 1,
+        "description_of_complaint": "Normal Fuse-off in",
+        "specified_period": null
+      },
+      {
+        "row_index": 2,
+        "description_of_complaint": "Town/ Cities (within 6 hours)",
+        "specified_period": "6 Hrs"
+      },
+      {
+        "row_index": 3,
+        "description_of_complaint": "Rural ( within 24 hours)",
+        "specified_period": "24 Hrs"
+      },
+      {
+        "row_index": 4,
+        "description_of_complaint": "Line Break down",
+        "specified_period": null
+      },
+      {
+        "row_index": 5,
+        "description_of_complaint": "Town/ Cities (Within 12 hours)",
+        "specified_period": "12 Hrs"
+      },
+      {
+        "row_index": 6,
+        "description_of_complaint": "Rural ( within 24 hours)",
+        "specified_period": "24 Hrs"
+      },
+      {
+        "row_index": 7,
+        "description_of_complaint": "Major Break - Down",
+        "specified_period": null
+      },
+      {
+        "row_index": 8,
+        "description_of_complaint": "Town/ Cities ( within 24 hours)",
+        "specified_period": "24 Hrs"
+      },
+      {
+        "row_index": 9,
+        "description_of_complaint": "Rural (within 48 hours)",
+        "specified_period": "48 Hrs"
+      },
+      {
+        "row_index": 10,
+        "description_of_complaint": "Distribution Transformer failure",
+        "specified_period": null
+      },
+      {
+        "row_index": 11,
+        "description_of_complaint": "Town/ Cities (within 24 hours)",
+        "specified_period": "24 hrs"
+      },
+      {
+        "row_index": 12,
+        "description_of_complaint": "Rural (within 48 hours)",
+        "specified_period": "48 Hrs"
+      },
+      {
+        "row_index": 13,
+        "description_of_complaint": "Quality of Power supply",
+        "specified_period": null
+      },
+      {
+        "row_index": 14,
+        "description_of_complaint": "Voltage Beyond Prescribed Limit",
+        "specified_period": null
+      },
+      {
+        "row_index": 15,
+        "description_of_complaint": "Improve the voltage variation within 15 days of original complaint if no expansion / enhancement of network is involved",
+        "specified_period": "15 days"
+      },
+      {
+        "row_index": 16,
+        "description_of_complaint": "Resolve the complaint within 120 days, in case of upto 11 kv &",
+        "specified_period": "120 days"
+      },
+      {
+        "row_index": 17,
+        "description_of_complaint": "Resolve the complaint within 180 days, in case of upto 33 kv",
+        "specified_period": "180 days"
+      },
+      {
+        "row_index": 18,
+        "description_of_complaint": "Complaints about meter",
+        "specified_period": null
+      },
+      {
+        "row_index": 19,
+        "description_of_complaint": "No. of replacement of burnt meters (if cause not attributable to consumer)within 30 working  days of removal of the meter.",
+        "specified_period": "30 working days"
+      },
+      {
+        "row_index": 20,
+        "description_of_complaint": "No. of replacement of burnt meters in all other cases(Within 15 days of receiving the payment from consumers)",
+        "specified_period": "15 days"
+      },
+      {
+        "row_index": 21,
+        "description_of_complaint": "Complaints about consumer ' s bills",
+        "specified_period": null
+      },
+      {
+        "row_index": 22,
+        "description_of_complaint": "Resolve the complaint regarding electricity bills",
+        "specified_period": "30 days"
+      }
+    ]
+  },
+  "cross_split_checks": {
+    "train_val_schema_exact_match": true,
+    "withheld_in_test": [
+      "complaint_type",
+      "complaint_sub_type",
+      "complaint_status",
+      "completion_by_date",
+      "completion_time",
+      "office_that_resolved_it"
+    ],
+    "duplicate_ids_train_val": 0,
+    "duplicate_ids_val_test": 0,
+    "duplicate_ids_train_test": 0,
+    "unseen_categories": {
+      "source": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 1
+      },
+      "circle_name": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 0
+      },
+      "division_name": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 0
+      },
+      "sub_division_name": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 0
+      },
+      "section_name": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 0
+      },
+      "segment_rural_urban": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 0
+      },
+      "category": {
+        "unseen_in_val": 0,
+        "unseen_in_test": 1
+      }
+    }
+  }
+}

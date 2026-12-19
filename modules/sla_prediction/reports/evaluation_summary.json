@@ -1,0 +1,620 @@
+{
+  "elapsed_seconds": 482.44,
+  "member1_module_status": "MISSING (modules/classification/inference.py not yet implemented by Member 1)",
+  "target_audit": {
+    "train": {
+      "total_rows": 742132,
+      "valid_resolved_rows": 738511,
+      "excluded_cancelled_rows": 3480,
+      "excluded_pending_or_open_rows": 61,
+      "excluded_invalid_timestamp_rows": 0,
+      "excluded_negative_duration_rows": 80,
+      "other_excluded_rows": 0,
+      "valid_pct": 99.5121
+    },
+    "val": {
+      "total_rows": 91685,
+      "valid_resolved_rows": 90969,
+      "excluded_cancelled_rows": 633,
+      "excluded_pending_or_open_rows": 72,
+      "excluded_invalid_timestamp_rows": 0,
+      "excluded_negative_duration_rows": 11,
+      "other_excluded_rows": 0,
+      "valid_pct": 99.2191
+    }
+  },
+  "sla_rule_match_counts_val": {
+    "matched": 55271,
+    "ambiguous": 31476,
+    "missing": 4938
+  },
+  "regression_validation_oracle": {
+    "global_median_baseline": {
+      "n": 90969,
+      "mae_hours": 105.1626,
+      "rmse_hours": 320.1328,
+      "median_ae_hours": 22.1042,
+      "r2": -0.0844
+    },
+    "segmented_median_baseline": {
+      "n": 90969,
+      "mae_hours": 104.48,
+      "rmse_hours": 288.1327,
+      "median_ae_hours": 18.9692,
+      "r2": 0.1215
+    },
+    "ridge_log1p_baseline": {
+      "n": 90969,
+      "mae_hours": 108.2289,
+      "rmse_hours": 324.2681,
+      "median_ae_hours": 18.0887,
+      "r2": -0.1126
+    },
+    "hgbr_mae": {
+      "n": 90969,
+      "mae_hours": 87.1656,
+      "rmse_hours": 261.5218,
+      "median_ae_hours": 19.1116,
+      "r2": 0.2763
+    },
+    "hgbr_mse": {
+      "n": 90969,
+      "mae_hours": 80.1373,
+      "rmse_hours": 249.1067,
+      "median_ae_hours": 17.4692,
+      "r2": 0.3434
+    },
+    "xgboost": {
+      "n": 90969,
+      "mae_hours": 121.7725,
+      "rmse_hours": 327.5499,
+      "median_ae_hours": 19.5729,
+      "r2": -0.1352
+    },
+    "random_forest": {
+      "n": 90969,
+      "mae_hours": 85.2579,
+      "rmse_hours": 258.8697,
+      "median_ae_hours": 20.4279,
+      "r2": 0.2909
+    },
+    "intake_only_hgbr_mae_no_member1": {
+      "n": 90969,
+      "mae_hours": 93.1769,
+      "rmse_hours": 269.0307,
+      "median_ae_hours": 21.2905,
+      "r2": 0.2342
+    }
+  },
+  "selected_regression_model": "hgbr_mse",
+  "subgroup_regression_by_type": [
+    {
+      "complaint_type": "No Power Supply-Individual",
+      "complaint_sub_type": "No Power Supply-Individual",
+      "n": 54525,
+      "low_sample_warning": false,
+      "mae_hours": 32.3181,
+      "median_ae_hours": 13.9041,
+      "mean_actual_hours": 44.9445,
+      "mean_pred_hours": 33.5237
+    },
+    {
+      "complaint_type": "No Power Supply-Area",
+      "complaint_sub_type": "No Power Supply-Area",
+      "n": 22092,
+      "low_sample_warning": false,
+      "mae_hours": 32.3519,
+      "median_ae_hours": 11.4494,
+      "mean_actual_hours": 40.8402,
+      "mean_pred_hours": 24.8803
+    },
+    {
+      "complaint_type": "Supply Issues",
+      "complaint_sub_type": "Low Voltage",
+      "n": 5123,
+      "low_sample_warning": false,
+      "mae_hours": 199.9367,
+      "median_ae_hours": 152.5637,
+      "mean_actual_hours": 308.7716,
+      "mean_pred_hours": 375.945
+    },
+    {
+      "complaint_type": "Meter Management",
+      "complaint_sub_type": "Meter Faulty",
+      "n": 4209,
+      "low_sample_warning": false,
+      "mae_hours": 519.009,
+      "median_ae_hours": 331.2678,
+      "mean_actual_hours": 702.3359,
+      "mean_pred_hours": 819.6019
+    },
+    {
+      "complaint_type": "Supply Issues",
+      "complaint_sub_type": "Voltage Fluctuation",
+      "n": 3351,
+      "low_sample_warning": false,
+      "mae_hours": 248.5047,
+      "median_ae_hours": 216.4247,
+      "mean_actual_hours": 454.8906,
+      "mean_pred_hours": 623.5505
+    },
+    {
+      "complaint_type": "Meter Management",
+      "complaint_sub_type": "Meter Burnt",
+      "n": 565,
+      "low_sample_warning": false,
+      "mae_hours": 664.7225,
+      "median_ae_hours": 396.3907,
+      "mean_actual_hours": 817.1185,
+      "mean_pred_hours": 898.8159
+    },
+    {
+      "complaint_type": "Billing Matters",
+      "complaint_sub_type": "Bill Revision",
+      "n": 519,
+      "low_sample_warning": false,
+      "mae_hours": 617.5522,
+      "median_ae_hours": 255.8992,
+      "mean_actual_hours": 711.1214,
+      "mean_pred_hours": 371.2428
+    },
+    {
+      "complaint_type": "Supply Issues",
+      "complaint_sub_type": "High Voltage",
+      "n": 260,
+      "low_sample_warning": false,
+      "mae_hours": 237.7722,
+      "median_ae_hours": 206.1697,
+      "mean_actual_hours": 440.8389,
+      "mean_pred_hours": 579.2501
+    },
+    {
+      "complaint_type": "Emergency",
+      "complaint_sub_type": "Fire/Accident/Hospital Electricity Issue",
+      "n": 225,
+      "low_sample_warning": false,
+      "mae_hours": 6.5332,
+      "median_ae_hours": 3.7104,
+      "mean_actual_hours": 7.5017,
+      "mean_pred_hours": 7.0922
+    },
+    {
+      "complaint_type": "Meter Reading",
+      "complaint_sub_type": "Wrong Reading",
+      "n": 99,
+      "low_sample_warning": false,
+      "mae_hours": 121.1807,
+      "median_ae_hours": 55.4869,
+      "mean_actual_hours": 151.1013,
+      "mean_pred_hours": 46.0104
+    },
+    {
+      "complaint_type": "Billing Matters",
+      "complaint_sub_type": "Arrears wrong",
+      "n": 1,
+      "low_sample_warning": true,
+      "mae_hours": 253.7389,
+      "median_ae_hours": 253.7389,
+      "mean_actual_hours": 197.17,
+      "mean_pred_hours": 450.9089
+    }
+  ],
+  "subgroup_regression_by_segment": [
+    {
+      "segment_rural_urban": "RURAL",
+      "n": 62850,
+      "low_sample_warning": false,
+      "mae_hours": 95.6737,
+      "median_ae_hours": 24.8614,
+      "mean_actual_hours": 134.0978,
+      "mean_pred_hours": 137.1284
+    },
+    {
+      "segment_rural_urban": "URBAN",
+      "n": 28119,
+      "low_sample_warning": false,
+      "mae_hours": 45.411,
+      "median_ae_hours": 5.9565,
+      "mean_actual_hours": 69.3235,
+      "mean_pred_hours": 74.0396
+    }
+  ],
+  "subgroup_regression_by_source": [
+    {
+      "source": "Call Centre",
+      "n": 55700,
+      "low_sample_warning": false,
+      "mae_hours": 60.2009,
+      "median_ae_hours": 18.2485,
+      "mean_actual_hours": 91.4421,
+      "mean_pred_hours": 94.0095
+    },
+    {
+      "source": "Mobile Application",
+      "n": 9770,
+      "low_sample_warning": false,
+      "mae_hours": 32.6418,
+      "median_ae_hours": 12.1841,
+      "mean_actual_hours": 45.0879,
+      "mean_pred_hours": 33.7536
+    },
+    {
+      "source": "IVRS",
+      "n": 9315,
+      "low_sample_warning": false,
+      "mae_hours": 48.302,
+      "median_ae_hours": 12.8681,
+      "mean_actual_hours": 71.1837,
+      "mean_pred_hours": 67.9722
+    },
+    {
+      "source": "Fuse Call Centre",
+      "n": 7352,
+      "low_sample_warning": false,
+      "mae_hours": 26.1978,
+      "median_ae_hours": 10.0865,
+      "mean_actual_hours": 31.7243,
+      "mean_pred_hours": 16.2456
+    },
+    {
+      "source": "Customer Care Centre",
+      "n": 5083,
+      "low_sample_warning": false,
+      "mae_hours": 535.8735,
+      "median_ae_hours": 324.031,
+      "mean_actual_hours": 704.1397,
+      "mean_pred_hours": 781.1439
+    },
+    {
+      "source": "Website",
+      "n": 2458,
+      "low_sample_warning": false,
+      "mae_hours": 70.2613,
+      "median_ae_hours": 19.7638,
+      "mean_actual_hours": 102.2035,
+      "mean_pred_hours": 121.559
+    },
+    {
+      "source": "Chat Bot",
+      "n": 1196,
+      "low_sample_warning": false,
+      "mae_hours": 46.5465,
+      "median_ae_hours": 12.9274,
+      "mean_actual_hours": 67.7438,
+      "mean_pred_hours": 65.368
+    },
+    {
+      "source": "Social Media",
+      "n": 50,
+      "low_sample_warning": false,
+      "mae_hours": 89.9043,
+      "median_ae_hours": 20.1274,
+      "mean_actual_hours": 189.9387,
+      "mean_pred_hours": 198.1167
+    },
+    {
+      "source": "E-Mail",
+      "n": 40,
+      "low_sample_warning": false,
+      "mae_hours": 365.3807,
+      "median_ae_hours": 162.0878,
+      "mean_actual_hours": 643.21,
+      "mean_pred_hours": 491.6075
+    },
+    {
+      "source": "WhatsApp",
+      "n": 5,
+      "low_sample_warning": true,
+      "mae_hours": 807.1722,
+      "median_ae_hours": 618.9911,
+      "mean_actual_hours": 120.6516,
+      "mean_pred_hours": 927.8238
+    }
+  ],
+  "classification_validation_oracle": {
+    "majority_class_baseline": {
+      "n": 55045,
+      "accuracy": 0.5527,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 1.0,
+      "threshold": 0.5,
+      "precision": 0.5527,
+      "recall": 1.0,
+      "f1": 0.7119,
+      "roc_auc": 0.5,
+      "pr_auc": 0.5527,
+      "brier_score": 0.2473,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 24620,
+        "fn": 0,
+        "tp": 30425
+      }
+    },
+    "deterministic_regression_baseline": {
+      "n": 55045,
+      "accuracy": 0.6979,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.6414,
+      "threshold": 0.5,
+      "precision": 0.6954,
+      "recall": 0.807,
+      "f1": 0.747,
+      "roc_auc": 0.7505,
+      "pr_auc": 0.7574,
+      "brier_score": 0.2052,
+      "confusion_matrix": {
+        "tn": 13864,
+        "fp": 10756,
+        "fn": 5873,
+        "tp": 24552
+      }
+    },
+    "logistic_regression_baseline": {
+      "n": 55045,
+      "accuracy": 0.6751,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.6137,
+      "threshold": 0.5,
+      "precision": 0.6856,
+      "recall": 0.7613,
+      "f1": 0.7215,
+      "roc_auc": 0.7339,
+      "pr_auc": 0.7581,
+      "brier_score": 0.2051,
+      "confusion_matrix": {
+        "tn": 14000,
+        "fp": 10620,
+        "fn": 7262,
+        "tp": 23163
+      }
+    },
+    "hgbc_raw": {
+      "n": 55045,
+      "accuracy": 0.7005,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.6311,
+      "threshold": 0.5,
+      "precision": 0.7007,
+      "recall": 0.8,
+      "f1": 0.747,
+      "roc_auc": 0.7608,
+      "pr_auc": 0.7801,
+      "brier_score": 0.1953,
+      "confusion_matrix": {
+        "tn": 14222,
+        "fp": 10398,
+        "fn": 6086,
+        "tp": 24339
+      }
+    },
+    "hgbc_calibrated": {
+      "n": 55045,
+      "accuracy": 0.6837,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.7054,
+      "threshold": 0.5,
+      "precision": 0.6676,
+      "recall": 0.852,
+      "f1": 0.7486,
+      "roc_auc": 0.741,
+      "pr_auc": 0.7568,
+      "brier_score": 0.2051,
+      "confusion_matrix": {
+        "tn": 11715,
+        "fp": 12905,
+        "fn": 4503,
+        "tp": 25922
+      }
+    },
+    "xgboost_raw": {
+      "n": 55045,
+      "accuracy": 0.6996,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.6443,
+      "threshold": 0.5,
+      "precision": 0.6958,
+      "recall": 0.8111,
+      "f1": 0.7491,
+      "roc_auc": 0.7606,
+      "pr_auc": 0.7799,
+      "brier_score": 0.1953,
+      "confusion_matrix": {
+        "tn": 13831,
+        "fp": 10789,
+        "fn": 5746,
+        "tp": 24679
+      }
+    },
+    "xgboost_calibrated": {
+      "n": 55045,
+      "accuracy": 0.6883,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.6847,
+      "threshold": 0.5,
+      "precision": 0.6761,
+      "recall": 0.8374,
+      "f1": 0.7481,
+      "roc_auc": 0.7472,
+      "pr_auc": 0.7634,
+      "brier_score": 0.2034,
+      "confusion_matrix": {
+        "tn": 12411,
+        "fp": 12209,
+        "fn": 4946,
+        "tp": 25479
+      }
+    },
+    "random_forest_calibrated": {
+      "n": 55045,
+      "accuracy": 0.6728,
+      "positive_prevalence": 0.5527,
+      "predicted_positive_rate": 0.7287,
+      "threshold": 0.5,
+      "precision": 0.6547,
+      "recall": 0.8631,
+      "f1": 0.7446,
+      "roc_auc": 0.7276,
+      "pr_auc": 0.7426,
+      "brier_score": 0.2091,
+      "confusion_matrix": {
+        "tn": 10771,
+        "fp": 13849,
+        "fn": 4164,
+        "tp": 26261
+      }
+    }
+  },
+  "selected_breach_classifier": "hgbc_raw",
+  "calibration_bins_val": [
+    {
+      "bin": "[0.0, 0.1)",
+      "count": 2265,
+      "mean_pred_prob": 0.0689,
+      "observed_breach_rate": 0.0636
+    },
+    {
+      "bin": "[0.1, 0.2)",
+      "count": 3963,
+      "mean_pred_prob": 0.1509,
+      "observed_breach_rate": 0.1413
+    },
+    {
+      "bin": "[0.2, 0.3)",
+      "count": 3736,
+      "mean_pred_prob": 0.2507,
+      "observed_breach_rate": 0.2746
+    },
+    {
+      "bin": "[0.3, 0.4)",
+      "count": 4522,
+      "mean_pred_prob": 0.3519,
+      "observed_breach_rate": 0.364
+    },
+    {
+      "bin": "[0.4, 0.5)",
+      "count": 5822,
+      "mean_pred_prob": 0.4519,
+      "observed_breach_rate": 0.4655
+    },
+    {
+      "bin": "[0.5, 0.6)",
+      "count": 6475,
+      "mean_pred_prob": 0.5507,
+      "observed_breach_rate": 0.5608
+    },
+    {
+      "bin": "[0.6, 0.7)",
+      "count": 8384,
+      "mean_pred_prob": 0.6526,
+      "observed_breach_rate": 0.6344
+    },
+    {
+      "bin": "[0.7, 0.8)",
+      "count": 11209,
+      "mean_pred_prob": 0.7484,
+      "observed_breach_rate": 0.7104
+    },
+    {
+      "bin": "[0.8, 0.9)",
+      "count": 5822,
+      "mean_pred_prob": 0.8431,
+      "observed_breach_rate": 0.8294
+    },
+    {
+      "bin": "[0.9, 1.0]",
+      "count": 2847,
+      "mean_pred_prob": 0.9302,
+      "observed_breach_rate": 0.9122
+    }
+  ],
+  "risk_tier_operational_oracle": [
+    {
+      "risk_level": "Low",
+      "total_count": 12205,
+      "evaluable_breach_count": 12109,
+      "observed_breach_rate": 0.2025
+    },
+    {
+      "risk_level": "Medium",
+      "total_count": 18651,
+      "evaluable_breach_count": 18540,
+      "observed_breach_rate": 0.5226
+    },
+    {
+      "risk_level": "High",
+      "total_count": 24415,
+      "evaluable_breach_count": 24396,
+      "observed_breach_rate": 0.7495
+    },
+    {
+      "risk_level": "MANUAL_REVIEW",
+      "total_count": 36414,
+      "evaluable_breach_count": 0,
+      "observed_breach_rate": null
+    }
+  ],
+  "realistic_member1_proxy_eval": {
+    "proxy_member1_val_exact_pair_accuracy": 0.6802,
+    "regression_metrics": {
+      "n": 90969,
+      "mae_hours": 95.78,
+      "rmse_hours": 279.43,
+      "median_ae_hours": 18.6961,
+      "r2": 0.1738
+    },
+    "classification_metrics_evaluable_matched": {
+      "n": 50290,
+      "accuracy": 0.6989,
+      "positive_prevalence": 0.5499,
+      "predicted_positive_rate": 0.6262,
+      "threshold": 0.5,
+      "precision": 0.6986,
+      "recall": 0.7956,
+      "f1": 0.744,
+      "roc_auc": 0.76,
+      "pr_auc": 0.7783,
+      "brier_score": 0.1959,
+      "confusion_matrix": {
+        "tn": 13143,
+        "fp": 9491,
+        "fn": 5653,
+        "tp": 22003
+      }
+    },
+    "risk_tier_operational": [
+      {
+        "risk_level": "Low",
+        "total_count": 15453,
+        "evaluable_breach_count": 11156,
+        "observed_breach_rate": 0.2045
+      },
+      {
+        "risk_level": "Medium",
+        "total_count": 23909,
+        "evaluable_breach_count": 17276,
+        "observed_breach_rate": 0.521
+      },
+      {
+        "risk_level": "High",
+        "total_count": 31516,
+        "evaluable_breach_count": 21858,
+        "observed_breach_rate": 0.7491
+      },
+      {
+        "risk_level": "MANUAL_REVIEW",
+        "total_count": 20807,
+        "evaluable_breach_count": 4755,
+        "observed_breach_rate": 0.5823
+      }
+    ]
+  },
+  "hidden_test_summary": {
+    "rows": 122466,
+    "predicted_resolution_hours_median": 29.5403,
+    "predicted_resolution_hours_mean": 62.2929,
+    "escalation_counts": {
+      "MANUAL_REVIEW": 122466
+    }
+  }
+}
